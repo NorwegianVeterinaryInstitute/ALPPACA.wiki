@@ -3,4 +3,4 @@ Welcome to the ALPPACA wiki!
 Contents:
 * [Pipeline description and programs](https://github.com/NorwegianVeterinaryInstitute/ALPPACA/wiki/Pipeline-and-program-descriptions)
 * [Input and Usage](https://github.com/NorwegianVeterinaryInstitute/ALPPACA/wiki/Input-and-Usage)
-* Output files
+* [Output files](https://github.com/NorwegianVeterinaryInstitute/ALPPACA/wiki/Output-files)
