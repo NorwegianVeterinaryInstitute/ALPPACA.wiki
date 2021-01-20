@@ -1,6 +1,6 @@
 ![](https://github.com/NorwegianVeterinaryInstitute/ALPPACA/blob/master/logo.png)
 
-# A tooL for Prokaryotic Phylogeny and Clustering Analysis
+# A tooL for Prokaryotic Phylogeny And Clustering Analysis
 
 Contents:
 * [Pipeline description and programs](https://github.com/NorwegianVeterinaryInstitute/ALPPACA/wiki/Pipeline-and-program-descriptions)
