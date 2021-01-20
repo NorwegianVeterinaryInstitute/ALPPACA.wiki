@@ -1,6 +1,6 @@
 Welcome to the ALPPACA wiki!
 
 Contents:
-* ALPPACA pipeline description and programs
+* [Pipeline description and programs](https://github.com/NorwegianVeterinaryInstitute/ALPPACA/wiki/Pipeline-and-program-descriptions)
 * [Input and Usage](https://github.com/NorwegianVeterinaryInstitute/ALPPACA/wiki/Input-and-Usage)
 * Output files
