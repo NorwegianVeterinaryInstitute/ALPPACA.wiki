@@ -3,7 +3,7 @@
 A tooL for Prokaryotic Phylogeny And Clustering Analysis (ALPPACA) is a phylogeny pipeline written in Nextflow. The pipeline consist of three tracks, depending on analysis input and user specifications: 
 
 ![](https://github.com/NorwegianVeterinaryInstitute/ALPPACA/blob/master/pipeline.png)
-*Figure 1: Flowchart of the three workflows in ALPPACA. Yellow boxes: Input. Blue boxes: Processes. Green background: Core gene workflow. Blue background: Core genome workflow. Red background: Mapping workflow. Grey background: output. Created with biorender.com*
+***Figure 1:** Flowchart of the three workflows in ALPPACA. Yellow boxes: Input. Blue boxes: Processes. Green background: Core gene workflow. Blue background: Core genome workflow. Red background: Mapping workflow. Grey background: output. Created with biorender.com*
 
 ### Core gene (Green)
 This track identifies the core genes in the input assemblies by running [Prokka](https://github.com/tseemann/prokka), followed by [Panaroo](https://github.com/gtonkinhill/panaroo) QC and Panaroo pan-genome. Then, duplicated genomes are removed with [seqkit](https://bioinf.shenwei.me/seqkit/) (optional). SNPs are then filtered with [snp-sites](https://github.com/sanger-pathogens/snp-sites) (optional). Then, a maximum likelihood (ML) tree is generated with [IQTree](http://www.iqtree.org/), and SNP distances are calculated with [snp-dists](https://github.com/tseemann/snp-dists).
